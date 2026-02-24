@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "home-banner",
+      "description": "Campus de la Universidad Central del Ecuador",
+      "imageUrl": "https://images.unsplash.com/photo-1559135197-8a45ea74d367?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1bml2ZXJzaXR5JTIwY2FtcHVzfGVufDB8fHx8MTc2NTQyMTIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "university campus"
+    },
+    {
+      "id": "destino-1",
+      "description": "Centro Histórico de Quito",
+      "imageUrl": "https://images.unsplash.com/photo-1755194354784-d83bcd1c3709?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoaXN0b3JpYyUyMGNpdHl8ZW58MHx8fHwxNzY1NDg5OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historic city"
+    },
+    {
+      "id": "destino-2",
+      "description": "Volcán Cotopaxi",
+      "imageUrl": "https://images.unsplash.com/photo-1644182321484-7c94f1224b24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2b2xjYW5vJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2NTQ4OTk3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volcano landscape"
+    },
+    {
+      "id": "destino-3",
+      "description": "Basílica del Voto Nacional",
+      "imageUrl": "https://images.unsplash.com/photo-1558204679-5c69c48f3694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnb3RoaWMlMjBjaHVyY2h8ZW58MHx8fHwxNzY1NDg5OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gothic church"
+    },
+    {
+      "id": "destino-4",
+      "description": "Ciudad Mitad del Mundo",
+      "imageUrl": "https://images.unsplash.com/photo-1648742864608-711ba8655be8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb251bWVudCUyMGVxdWF0b3J8ZW58MHx8fHwxNzY1NDg5OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "monument equator"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "Mapa de la ciudad",
+      "imageUrl": "https://images.unsplash.com/photo-1717700299581-c2fc3fad4ee8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2NTQ0NDc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    },
+    {
+      "id": "ruta-map-placeholder",
+      "description": "Trazado de una ruta en el mapa",
+      "imageUrl": "https://images.unsplash.com/photo-1532154187607-d766ed024aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXAlMjByb3V0ZXxlbnwwfHx8fDE3NjU0MzMyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map route"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+src/config/local_config.json
+.env
+venv/
+.env
